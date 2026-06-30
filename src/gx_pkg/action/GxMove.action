@@ -1,0 +1,16 @@
+# GxMove 自定义动作
+# 控制机器人移动到目标位置并反馈进度
+
+# 目标（Goal）：目标位置
+float32 target_x
+float32 target_y
+---
+# 结果（Result）：最终位置
+float32 final_x
+float32 final_y
+float32 distance_traveled
+---
+# 反馈（Feedback）：当前进度
+float32 current_x
+float32 current_y
+float32 progress_percent
